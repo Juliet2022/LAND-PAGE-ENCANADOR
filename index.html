@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Encanador Profissional</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.hero{
+  height:100vh;
+  background-image:url("https://images.unsplash.com/photo-1581578731548-c64695cc6952");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+  padding:20px;
+}
+
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.5);
+}
+
+.hero-content{
+  position:relative;
+  max-width:700px;
+}
+
+.hero h1{
+  font-size:2.5rem;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:1.1rem;
+  margin-bottom:25px;
+  line-height:1.5;
+}
+
+.btn{
+  display:inline-block;
+  background:#1e90ff;
+  color:white;
+  padding:14px 28px;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#0f6ad8;
+}
+
+@media (max-width:768px){
+  .hero h1{
+    font-size:2rem;
+  }
+
+  .hero p{
+    font-size:1rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Encanador de Confiança na Sua Cidade</h1>
+    <p>Atendimento rápido para vazamentos, desentupimentos e manutenção hidráulica. Profissionais qualificados prontos para ajudar 24 horas.</p>
+    <a href="#contato" class="btn">Solicitar Atendimento</a>
+  </div>
+</section>
+
+</body>
+</html>
